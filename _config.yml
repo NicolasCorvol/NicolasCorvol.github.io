@@ -25,7 +25,7 @@ author:
   avatar           : "profil_photo.jpg"
   name             : "Nicolas Corvol"
   pronouns         : # example: "she/her"
-  bio              : "Phd student in AI and OR"
+  bio              : "PhD student in AI and OR"
   location         : "Ecole des Ponts"
   employer         :
   uri              : # URL
@@ -227,7 +227,7 @@ collections:
   #   output: true
   #   permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 

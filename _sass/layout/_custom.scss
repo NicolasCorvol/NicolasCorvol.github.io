@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Personal design touches (remove the "layout/custom" import to undo them)
+   Colours are shared with the CV page (_cv.scss).
+   ========================================================================== */
+
+html {
+  --accent: #603993;
+  --accent-soft: rgba(96, 57, 147, 0.08);
+}
+
+html[data-theme="dark"] {
+  --accent: #C3A6EA;
+  --accent-soft: rgba(195, 166, 234, 0.1);
+}
+
+/* Links */
+.page__content a:not(.btn):not(.cv-section-link),
+.archive__item a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: #EF6F6C;
+  }
+}
+
+/* Page titles: short coloured bar underneath */
+.page__title::after,
+.archive > h1.page__title::after {
+  content: "";
+  display: block;
+  width: 2.2em;
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent), #EF6F6C);
+}
+
+/* Menu: underline on hover */
+.greedy-nav .visible-links a:hover::before {
+  background: #EF6F6C;
+}
+
+/* Section headings */
+.page__content > h1 {
+  font-size: 1.3em;
+  color: var(--accent);
+  border-bottom: none;
+}
+
+/* News as a timeline */
+.page__content ul.timeline {
+  margin-left: 6px;
+  padding: 0 0 0 20px;
+  border-left: 2px solid var(--accent);
+  list-style: none;
+
+  li {
+    position: relative;
+    margin-bottom: 12px;
+  }
+
+  li::before {
+    content: "";
+    position: absolute;
+    top: 0.45em;
+    left: -27px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #EF6F6C;
+  }
+}
+
+/* Teaching and publications entries as cards */
+.list__item .archive__item {
+  margin-bottom: 18px;
+  padding: 4px 20px;
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent-soft);
+  transition: transform 0.15s ease;
+
+  &:hover {
+    transform: translateX(4px);
+  }
+
+  .archive__item-title {
+    margin-top: 0.6em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .list__item .archive__item {
+    transition: none;
+  }
+}

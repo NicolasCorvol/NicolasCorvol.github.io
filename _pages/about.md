@@ -13,6 +13,13 @@ I am a PhD student at Ecole Nationale des Ponts et Chaussées [CERMICS](https://
 
 Before that, I graduated from Ecole Des Ponts ([ENPC](https://ecoledesponts.fr/)) and got a master’s degree in Operations Research ([MPRO](https://uma.ip-paris.fr/mpro)).
 
+News
+======
+
+* **Nov. 2026**: co-organized the [KIRO2026](https://kiro.enpc.org/) hackathon.
+* **Nov. 2026**: presented our work at the [PGMO Days](https://fondation-hadamard.fr/fr/programmes/les-programmes-thematiques/home/pgmo-days/).
+{: .timeline}
+
 Research Topics
 ======
 

@@ -1,0 +1,148 @@
+/* ==========================================================================
+   CV page
+   ========================================================================== */
+
+html {
+  --cv-title: #603993;
+  --cv-text: #3a2358;
+  --cv-accent: #EF6F6C;
+  --cv-icon: #1C7293;
+  --cv-date-bg: #1C7293;
+  --cv-date-text: #F9F3DC;
+  --cv-section-bg: #FCF9EE;
+  --cv-separator: #A888D1;
+}
+
+html[data-theme="dark"] {
+  --cv-title: #C3A6EA;
+  --cv-text: #E4DAF2;
+  --cv-icon: #6FBFDD;
+  --cv-section-bg: rgba(255, 255, 255, 0.05);
+  --cv-separator: #6B5390;
+}
+
+.cv-page-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  align-items: start;
+
+  @include breakpoint($large) {
+    grid-template-columns: 8em 1fr;
+  }
+}
+
+.cv-left-column {
+  @include breakpoint($large) {
+    position: sticky;
+    top: 6em;
+  }
+}
+
+a.cv-section-link,
+a.cv-section-link:visited {
+  display: block;
+  font-weight: bold;
+  font-size: 0.8em;
+  padding: 6px 10px;
+  margin-bottom: 5px;
+  color: var(--cv-text);
+  text-decoration: none;
+  border-left: 4px solid transparent;
+}
+
+a.cv-section-link:hover,
+a.cv-section-link.active {
+  color: var(--cv-accent);
+  text-decoration: underline;
+}
+
+a.cv-section-link.active {
+  border-left-color: var(--cv-accent);
+}
+
+.cv-section {
+  padding: 6px 18px;
+  border-radius: 6px;
+  background-color: var(--cv-section-bg);
+  scroll-margin-top: 6em;
+}
+
+.cv-section + .cv-section {
+  margin-top: 30px;
+}
+
+.page__content .cv-section h2 {
+  font-size: 1.4em;
+  color: var(--cv-title);
+  border-bottom: 4px solid var(--cv-title);
+  padding-bottom: 8px;
+  margin: 0.3em 0 1em;
+}
+
+.cv-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+  align-items: start;
+
+  @include breakpoint($medium) {
+    grid-template-columns: 10em 1fr;
+    gap: 15px;
+  }
+
+  &:not(:last-child) {
+    border-bottom: 1px solid var(--cv-separator);
+  }
+}
+
+.cv-item-date {
+  justify-self: start;
+  background: var(--cv-date-bg);
+  color: var(--cv-date-text);
+  font-weight: bold;
+  font-size: 0.7em;
+  padding: 4px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.cv-item-title {
+  font-weight: bold;
+  color: var(--cv-text);
+  font-size: 0.95em;
+}
+
+.cv-item-place,
+.cv-item-people,
+.cv-item-text {
+  color: var(--cv-text);
+  font-size: 0.75em;
+}
+
+.cv-item-place {
+  font-weight: bold;
+}
+
+.cv-item-people {
+  font-style: italic;
+}
+
+.cv-item-place::before,
+.cv-item-people::before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900; /* required by the solid icons */
+  font-style: normal;
+  color: var(--cv-icon);
+  margin-right: 8px;
+}
+
+.cv-item-place::before {
+  content: "\f19c";
+}
+
+.cv-item-people::before {
+  content: "\f500";
+}
